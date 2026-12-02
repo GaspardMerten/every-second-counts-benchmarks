@@ -1,0 +1,11 @@
+## Scenario 3, tram 9, Sep-Oct 2024 vs 2025, 10 %
+- direction 0 (to Roi Baudouin), days [37, 43]: resolved between stops 148; Jette segments 7
+  - 1.96: flagged 28 (Jette 7, others 21 of 141, of which >=20 %: 11)
+  - t: flagged 27 (Jette 7, others 20)
+  - t + BH: flagged 17 (Jette 5, others 12, of which >=20 %: 9)
+  - Jette time A 38.5 s, B 27.2 s
+- direction 1 (to Groot-Bijgaarden), days [37, 43]: resolved between stops 148; Jette segments 7
+  - 1.96: flagged 42 (Jette 7, others 35 of 141, of which >=20 %: 18)
+  - t: flagged 41 (Jette 7, others 34)
+  - t + BH: flagged 25 (Jette 7, others 18, of which >=20 %: 17)
+  - Jette time A 33.9 s, B 24.5 s

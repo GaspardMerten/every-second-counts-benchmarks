@@ -1,0 +1,13 @@
+# Library and platform at the commits used for the paper (branch icde-demo)
+microsegments @ git+https://github.com/GaspardMerten/microsegments@a01a0a7
+stibms @ git+https://github.com/GaspardMerten/StibMicrosegments@338d5d8
+# Storage benchmark
+gtfs-rt-aggregator==0.13.0
+gtfs-realtime-bindings==3.0.0
+duckdb==2.0.1
+psycopg[binary]==3.3.9
+pyarrow==26.0.1
+polars==2.2.0
+numpy==2.5.5
+# Recording the Helsinki 1 Hz stream
+paho-mqtt==2.2.0

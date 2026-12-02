@@ -1,0 +1,8 @@
+# PostgreSQL 16 for the storage benchmarks (E27, E27b). Defaults except shared_buffers.
+services:
+  pg:
+    image: postgres:16
+    environment:
+      POSTGRES_PASSWORD: bench
+    command: ["postgres", "-c", "shared_buffers=4GB"]
+    ports: ["55499:5432"]

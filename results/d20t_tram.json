@@ -1,0 +1,1168 @@
+[
+ {
+  "line": "4",
+  "to": "Stalle (P)",
+  "days": [
+   42,
+   43
+  ],
+  "minutes": 30.6,
+  "shares": {
+   "stop": 42.4,
+   "slow": 8.5,
+   "regulation": 7.8,
+   "moving": 41.2
+  },
+  "top_slow": {
+   "from": "Lemonnier",
+   "to": "Gare Du Midi",
+   "m": 88,
+   "s": 34.6,
+   "x": 3.22
+  },
+  "flag_runs": [],
+  "flagged": 1,
+  "resolved": 170
+ },
+ {
+  "line": "4",
+  "to": "Gare Du Nord",
+  "days": [
+   42,
+   43
+  ],
+  "minutes": 30.4,
+  "shares": {
+   "stop": 41.3,
+   "slow": 10.4,
+   "regulation": 10.7,
+   "moving": 37.7
+  },
+  "top_slow": {
+   "from": "Gare Du Midi",
+   "to": "Lemonnier",
+   "m": 176,
+   "s": 63.4,
+   "x": 3.3
+  },
+  "flag_runs": [],
+  "flagged": 1,
+  "resolved": 158
+ },
+ {
+  "line": "7",
+  "to": "Heysel",
+  "days": [
+   42,
+   43
+  ],
+  "minutes": 52.8,
+  "shares": {
+   "stop": 39.9,
+   "slow": 4.8,
+   "regulation": 13.3,
+   "moving": 42.0
+  },
+  "top_slow": {
+   "from": "Roffiaen",
+   "to": "Etterbeek Gare",
+   "m": 61,
+   "s": 27.6,
+   "x": 3.45
+  },
+  "flag_runs": [
+   {
+    "verdict": "shorter",
+    "from": "Arsenal",
+    "to": "Petillon",
+    "n": 3,
+    "m": 146,
+    "a": 25.4,
+    "b": 17.6
+   },
+   {
+    "verdict": "shorter",
+    "from": "Boileau",
+    "to": "Montgomery",
+    "n": 4,
+    "m": 261,
+    "a": 47.9,
+    "b": 28.4
+   },
+   {
+    "verdict": "longer",
+    "from": "Montgomery",
+    "to": "Georges Henri",
+    "n": 3,
+    "m": 180,
+    "a": 9.3,
+    "b": 14.2
+   },
+   {
+    "verdict": "shorter",
+    "from": "Chazal",
+    "to": "Heliotropes",
+    "n": 8,
+    "m": 280,
+    "a": 38.7,
+    "b": 24.3
+   },
+   {
+    "verdict": "longer",
+    "from": "Buissonnets",
+    "to": "Araucaria",
+    "n": 3,
+    "m": 176,
+    "a": 16.1,
+    "b": 38.1
+   },
+   {
+    "verdict": "shorter",
+    "from": "Araucaria",
+    "to": "De Wand",
+    "n": 6,
+    "m": 385,
+    "a": 40.3,
+    "b": 25.1
+   }
+  ],
+  "flagged": 57,
+  "resolved": 247
+ },
+ {
+  "line": "7",
+  "to": "Churchill",
+  "days": [
+   42,
+   43
+  ],
+  "minutes": 52.0,
+  "shares": {
+   "stop": 39.2,
+   "slow": 5.6,
+   "regulation": 12.6,
+   "moving": 42.7
+  },
+  "top_slow": {
+   "from": "Leopold Iii",
+   "to": "Meiser",
+   "m": 64,
+   "s": 34.7,
+   "x": 4.21
+  },
+  "flag_runs": [
+   {
+    "verdict": "longer",
+    "from": "Saint-Lambert",
+    "to": "De Wand",
+    "n": 3,
+    "m": 239,
+    "a": 13.7,
+    "b": 21.7
+   },
+   {
+    "verdict": "longer",
+    "from": "Docks Bruxsel",
+    "to": "Princ. Elisabeth",
+    "n": 3,
+    "m": 91,
+    "a": 18.5,
+    "b": 31.1
+   },
+   {
+    "verdict": "shorter",
+    "from": "Heliotropes",
+    "to": "Chazal",
+    "n": 8,
+    "m": 263,
+    "a": 36.9,
+    "b": 23.0
+   },
+   {
+    "verdict": "shorter",
+    "from": "Georges Henri",
+    "to": "Montgomery",
+    "n": 8,
+    "m": 473,
+    "a": 59.8,
+    "b": 36.5
+   }
+  ],
+  "flagged": 50,
+  "resolved": 250
+ },
+ {
+  "line": "8",
+  "to": "Boondael Gare",
+  "days": [
+   42,
+   38
+  ],
+  "minutes": 19.8,
+  "shares": {
+   "stop": 41.2,
+   "slow": 8.0,
+   "regulation": 12.7,
+   "moving": 38.2
+  },
+  "top_slow": {
+   "from": "Abbaye",
+   "to": "Legrand",
+   "m": 57,
+   "s": 43.8,
+   "x": 5.83
+  },
+  "flag_runs": [
+   {
+    "verdict": "longer",
+    "from": "Legrand",
+    "to": "Buyl",
+    "n": 3,
+    "m": 92,
+    "a": 24.7,
+    "b": 52.8
+   }
+  ],
+  "flagged": 9,
+  "resolved": 82
+ },
+ {
+  "line": "8",
+  "to": "Louise",
+  "days": [
+   42,
+   38
+  ],
+  "minutes": 20.8,
+  "shares": {
+   "stop": 43.8,
+   "slow": 5.5,
+   "regulation": 18.1,
+   "moving": 32.5
+  },
+  "top_slow": {
+   "from": "Vleurgat",
+   "to": "Bailli",
+   "m": 30,
+   "s": 17.9,
+   "x": 4.47
+  },
+  "flag_runs": [],
+  "flagged": 12,
+  "resolved": 80
+ },
+ {
+  "line": "9",
+  "to": "Roi Baudouin",
+  "days": [
+   37,
+   43
+  ],
+  "minutes": 36.3,
+  "shares": {
+   "stop": 42.6,
+   "slow": 6.7,
+   "regulation": 17.1,
+   "moving": 33.6
+  },
+  "top_slow": {
+   "from": "Besme",
+   "to": "Simonis",
+   "m": 219,
+   "s": 76.6,
+   "x": 2.76
+  },
+  "flag_runs": [
+   {
+    "verdict": "shorter",
+    "from": "Broustin",
+    "to": "Miroir",
+    "n": 4,
+    "m": 148,
+    "a": 25.5,
+    "b": 17.5
+   }
+  ],
+  "flagged": 17,
+  "resolved": 148
+ },
+ {
+  "line": "9",
+  "to": "Groot-Bijgaarden",
+  "days": [
+   37,
+   43
+  ],
+  "minutes": 34.1,
+  "shares": {
+   "stop": 41.6,
+   "slow": 5.9,
+   "regulation": 16.6,
+   "moving": 35.9
+  },
+  "top_slow": {
+   "from": "De Heyn",
+   "to": "Arbre Ballon",
+   "m": 62,
+   "s": 27.7,
+   "x": 3.45
+  },
+  "flag_runs": [
+   {
+    "verdict": "shorter",
+    "from": "Miroir",
+    "to": "Broustin",
+    "n": 7,
+    "m": 215,
+    "a": 33.9,
+    "b": 24.5
+   },
+   {
+    "verdict": "shorter",
+    "from": "Broustin",
+    "to": "Simonis",
+    "n": 3,
+    "m": 118,
+    "a": 36.5,
+    "b": 23.8
+   }
+  ],
+  "flagged": 25,
+  "resolved": 148
+ },
+ {
+  "line": "10",
+  "to": "Churchill",
+  "days": [
+   27,
+   43
+  ],
+  "minutes": 50.8,
+  "shares": {
+   "stop": 37.1,
+   "slow": 5.7,
+   "regulation": 12.9,
+   "moving": 44.3
+  },
+  "top_slow": {
+   "from": "Lemonnier",
+   "to": "Gare Du Midi",
+   "m": 90,
+   "s": 36.1,
+   "x": 3.06
+  },
+  "flag_runs": [],
+  "flagged": 4,
+  "resolved": 223
+ },
+ {
+  "line": "10",
+  "to": "Hopital Militaire",
+  "days": [
+   27,
+   43
+  ],
+  "minutes": 48.3,
+  "shares": {
+   "stop": 38.1,
+   "slow": 4.1,
+   "regulation": 16.1,
+   "moving": 41.6
+  },
+  "top_slow": {
+   "from": "Gare Du Midi",
+   "to": "Lemonnier",
+   "m": 182,
+   "s": 67.6,
+   "x": 3.03
+  },
+  "flag_runs": [],
+  "flagged": 3,
+  "resolved": 216
+ },
+ {
+  "line": "18",
+  "to": "Van Haelen",
+  "days": [
+   42,
+   43
+  ],
+  "minutes": 20.7,
+  "shares": {
+   "stop": 41.6,
+   "slow": 12.0,
+   "regulation": 9.9,
+   "moving": 36.6
+  },
+  "top_slow": {
+   "from": "Bens",
+   "to": "Xavier De Bue",
+   "m": 119,
+   "s": 51.9,
+   "x": 2.64
+  },
+  "flag_runs": [],
+  "flagged": 6,
+  "resolved": 63
+ },
+ {
+  "line": "18",
+  "to": "Albert",
+  "days": [
+   42,
+   43
+  ],
+  "minutes": 18.6,
+  "shares": {
+   "stop": 48.9,
+   "slow": 2.0,
+   "regulation": 16.8,
+   "moving": 32.4
+  },
+  "top_slow": {
+   "from": "Crematorium",
+   "to": "Bourdon",
+   "m": 29,
+   "s": 12.5,
+   "x": 3.28
+  },
+  "flag_runs": [],
+  "flagged": 2,
+  "resolved": 61
+ },
+ {
+  "line": "19",
+  "to": "De Wand",
+  "days": [
+   41,
+   43
+  ],
+  "minutes": 14.9,
+  "shares": {
+   "stop": 40.3,
+   "slow": 10.4,
+   "regulation": 0.0,
+   "moving": 49.3
+  },
+  "top_slow": {
+   "from": "Ernest Salu",
+   "to": "Stuyvenbergh",
+   "m": 31,
+   "s": 34.5,
+   "x": 7.49
+  },
+  "flag_runs": [
+   {
+    "verdict": "shorter",
+    "from": "Broustin",
+    "to": "Miroir",
+    "n": 3,
+    "m": 178,
+    "a": 31.7,
+    "b": 23.6
+   }
+  ],
+  "flagged": 7,
+  "resolved": 51
+ },
+ {
+  "line": "19",
+  "to": "Simonis",
+  "days": [
+   41,
+   43
+  ],
+  "minutes": 15.1,
+  "shares": {
+   "stop": 42.4,
+   "slow": 12.0,
+   "regulation": 0.0,
+   "moving": 45.6
+  },
+  "top_slow": {
+   "from": "Place R. Astrid",
+   "to": "Miroir",
+   "m": 58,
+   "s": 61.1,
+   "x": 7.07
+  },
+  "flag_runs": [
+   {
+    "verdict": "shorter",
+    "from": "Place R. Astrid",
+    "to": "Broustin",
+    "n": 5,
+    "m": 274,
+    "a": 56.6,
+    "b": 39.1
+   }
+  ],
+  "flagged": 15,
+  "resolved": 53
+ },
+ {
+  "line": "25",
+  "to": "Rogier",
+  "days": [
+   41,
+   43
+  ],
+  "minutes": 43.7,
+  "shares": {
+   "stop": 39.1,
+   "slow": 9.1,
+   "regulation": 10.2,
+   "moving": 41.6
+  },
+  "top_slow": {
+   "from": "Liedts",
+   "to": "Thomas",
+   "m": 89,
+   "s": 54.8,
+   "x": 4.05
+  },
+  "flag_runs": [
+   {
+    "verdict": "shorter",
+    "from": "Vub",
+    "to": "Arsenal",
+    "n": 3,
+    "m": 86,
+    "a": 17.9,
+    "b": 13.2
+   },
+   {
+    "verdict": "shorter",
+    "from": "Boileau",
+    "to": "Montgomery",
+    "n": 6,
+    "m": 308,
+    "a": 46.7,
+    "b": 31.7
+   },
+   {
+    "verdict": "shorter",
+    "from": "Diamant",
+    "to": "Meiser",
+    "n": 3,
+    "m": 181,
+    "a": 28.5,
+    "b": 14.6
+   }
+  ],
+  "flagged": 24,
+  "resolved": 164
+ },
+ {
+  "line": "25",
+  "to": "Boondael Gare",
+  "days": [
+   41,
+   43
+  ],
+  "minutes": 39.9,
+  "shares": {
+   "stop": 42.1,
+   "slow": 9.8,
+   "regulation": 9.4,
+   "moving": 38.7
+  },
+  "top_slow": {
+   "from": "Gare Du Nord",
+   "to": "Thomas",
+   "m": 153,
+   "s": 64.6,
+   "x": 3.5
+  },
+  "flag_runs": [
+   {
+    "verdict": "shorter",
+    "from": "Gare Du Nord",
+    "to": "Thomas",
+    "n": 3,
+    "m": 184,
+    "a": 60.5,
+    "b": 30.2
+   },
+   {
+    "verdict": "shorter",
+    "from": "Georges Henri",
+    "to": "Montgomery",
+    "n": 3,
+    "m": 148,
+    "a": 21.9,
+    "b": 13.5
+   }
+  ],
+  "flagged": 19,
+  "resolved": 174
+ },
+ {
+  "line": "35",
+  "to": "Esplanade",
+  "days": [
+   27,
+   43
+  ],
+  "minutes": 23.9,
+  "shares": {
+   "stop": 37.3,
+   "slow": 2.2,
+   "regulation": 42.0,
+   "moving": 18.4
+  },
+  "top_slow": {
+   "from": "Meiser",
+   "to": "Leopold Iii",
+   "m": 65,
+   "s": 22.0,
+   "x": 2.56
+  },
+  "flag_runs": [
+   {
+    "verdict": "longer",
+    "from": "Buissonnets",
+    "to": "Araucaria",
+    "n": 3,
+    "m": 176,
+    "a": 17.6,
+    "b": 37.6
+   },
+   {
+    "verdict": "shorter",
+    "from": "Araucaria",
+    "to": "De Wand",
+    "n": 3,
+    "m": 182,
+    "a": 22.7,
+    "b": 14.4
+   }
+  ],
+  "flagged": 11,
+  "resolved": 104
+ },
+ {
+  "line": "35",
+  "to": "Bienfaiteurs",
+  "days": [
+   27,
+   43
+  ],
+  "minutes": 23.5,
+  "shares": {
+   "stop": 34.2,
+   "slow": 2.3,
+   "regulation": 44.5,
+   "moving": 19.0
+  },
+  "top_slow": {
+   "from": "Princ. Elisabeth",
+   "to": "Demolder",
+   "m": 31,
+   "s": 13.1,
+   "x": 3.45
+  },
+  "flag_runs": [],
+  "flagged": 3,
+  "resolved": 100
+ },
+ {
+  "line": "39",
+  "to": "Ban-Eik",
+  "days": [
+   41,
+   43
+  ],
+  "minutes": 23.8,
+  "shares": {
+   "stop": 39.1,
+   "slow": 2.7,
+   "regulation": 28.8,
+   "moving": 29.4
+  },
+  "top_slow": {
+   "from": "Leopold Ii",
+   "to": "Jules Cesar",
+   "m": 30,
+   "s": 12.8,
+   "x": 4.31
+  },
+  "flag_runs": [],
+  "flagged": 4,
+  "resolved": 120
+ },
+ {
+  "line": "39",
+  "to": "Montgomery",
+  "days": [
+   41,
+   43
+  ],
+  "minutes": 24.5,
+  "shares": {
+   "stop": 39.3,
+   "slow": 7.8,
+   "regulation": 29.4,
+   "moving": 23.6
+  },
+  "top_slow": {
+   "from": "Leopold Ii",
+   "to": "Gj Martin",
+   "m": 230,
+   "s": 70.8,
+   "x": 3.34
+  },
+  "flag_runs": [],
+  "flagged": 5,
+  "resolved": 121
+ },
+ {
+  "line": "44",
+  "to": "Trois Couleurs",
+  "days": [
+   41,
+   43
+  ],
+  "minutes": 9.8,
+  "shares": {
+   "stop": 36.1,
+   "slow": 8.6,
+   "regulation": 26.9,
+   "moving": 28.4
+  },
+  "top_slow": {
+   "from": "Leopold Ii",
+   "to": "Jules Cesar",
+   "m": 30,
+   "s": 11.1,
+   "x": 2.96
+  },
+  "flag_runs": [],
+  "flagged": 5,
+  "resolved": 39
+ },
+ {
+  "line": "44",
+  "to": "Montgomery",
+  "days": [
+   41,
+   43
+  ],
+  "minutes": 10.7,
+  "shares": {
+   "stop": 34.5,
+   "slow": 12.2,
+   "regulation": 32.2,
+   "moving": 21.0
+  },
+  "top_slow": {
+   "from": "Leopold Ii",
+   "to": "Gj Martin",
+   "m": 172,
+   "s": 53.3,
+   "x": 2.93
+  },
+  "flag_runs": [],
+  "flagged": 3,
+  "resolved": 43
+ },
+ {
+  "line": "51",
+  "to": "Gare Du Midi",
+  "days": [
+   42,
+   43
+  ],
+  "minutes": 32.5,
+  "shares": {
+   "stop": 47.5,
+   "slow": 7.3,
+   "regulation": 12.4,
+   "moving": 32.8
+  },
+  "top_slow": {
+   "from": "Sainctelette",
+   "to": "Yser",
+   "m": 64,
+   "s": 33.8,
+   "x": 3.73
+  },
+  "flag_runs": [],
+  "flagged": 4,
+  "resolved": 112
+ },
+ {
+  "line": "51",
+  "to": "Stade",
+  "days": [
+   42,
+   43
+  ],
+  "minutes": 31.1,
+  "shares": {
+   "stop": 44.4,
+   "slow": 4.4,
+   "regulation": 15.7,
+   "moving": 35.5
+  },
+  "top_slow": {
+   "from": "Ribaucourt",
+   "to": "Jubile",
+   "m": 30,
+   "s": 16.2,
+   "x": 3.62
+  },
+  "flag_runs": [],
+  "flagged": 7,
+  "resolved": 113
+ },
+ {
+  "line": "55",
+  "to": "Rogier",
+  "days": [
+   41,
+   43
+  ],
+  "minutes": 24.7,
+  "shares": {
+   "stop": 37.6,
+   "slow": 4.8,
+   "regulation": 0.0,
+   "moving": 57.6
+  },
+  "top_slow": {
+   "from": "Liedts",
+   "to": "Thomas",
+   "m": 30,
+   "s": 28.2,
+   "x": 5.08
+  },
+  "flag_runs": [
+   {
+    "verdict": "longer",
+    "from": "Tilleul",
+    "to": "Helmet",
+    "n": 5,
+    "m": 145,
+    "a": 23.7,
+    "b": 46.4
+   }
+  ],
+  "flagged": 8,
+  "resolved": 95
+ },
+ {
+  "line": "55",
+  "to": "Da Vinci",
+  "days": [
+   41,
+   43
+  ],
+  "minutes": 24.2,
+  "shares": {
+   "stop": 44.8,
+   "slow": 2.3,
+   "regulation": 0.0,
+   "moving": 52.9
+  },
+  "top_slow": {
+   "from": "Foyer Schaerbeek.",
+   "to": "Helmet",
+   "m": 29,
+   "s": 18.4,
+   "x": 3.6
+  },
+  "flag_runs": [],
+  "flagged": 9,
+  "resolved": 97
+ },
+ {
+  "line": "62",
+  "to": "Heysel",
+  "days": [
+   41,
+   43
+  ],
+  "minutes": 50.3,
+  "shares": {
+   "stop": 37.6,
+   "slow": 11.9,
+   "regulation": 7.6,
+   "moving": 42.9
+  },
+  "top_slow": {
+   "from": "Pentathlon",
+   "to": "Leopold Iii",
+   "m": 122,
+   "s": 51.1,
+   "x": 2.88
+  },
+  "flag_runs": [],
+  "flagged": 5,
+  "resolved": 152
+ },
+ {
+  "line": "62",
+  "to": "Eurocontrol",
+  "days": [
+   41,
+   43
+  ],
+  "minutes": 47.6,
+  "shares": {
+   "stop": 40.7,
+   "slow": 9.3,
+   "regulation": 13.0,
+   "moving": 37.0
+  },
+  "top_slow": {
+   "from": "Jacobs Fontaine",
+   "to": "Bockstael",
+   "m": 30,
+   "s": 47.0,
+   "x": 11.26
+  },
+  "flag_runs": [],
+  "flagged": 10,
+  "resolved": 153
+ },
+ {
+  "line": "81",
+  "to": "Ichec",
+  "days": [
+   41,
+   43
+  ],
+  "minutes": 60.3,
+  "shares": {
+   "stop": 44.6,
+   "slow": 8.3,
+   "regulation": 12.1,
+   "moving": 35.0
+  },
+  "top_slow": {
+   "from": "Trinite",
+   "to": "Bailli",
+   "m": 204,
+   "s": 145.2,
+   "x": 4.23
+  },
+  "flag_runs": [
+   {
+    "verdict": "shorter",
+    "from": "Bara",
+    "to": "Gare Du Midi",
+    "n": 3,
+    "m": 92,
+    "a": 35.8,
+    "b": 27.8
+   }
+  ],
+  "flagged": 8,
+  "resolved": 182
+ },
+ {
+  "line": "81",
+  "to": "Marius Renard",
+  "days": [
+   41,
+   43
+  ],
+  "minutes": 55.2,
+  "shares": {
+   "stop": 47.6,
+   "slow": 4.4,
+   "regulation": 8.4,
+   "moving": 39.6
+  },
+  "top_slow": {
+   "from": "Dautzenberg",
+   "to": "Bailli",
+   "m": 125,
+   "s": 75.5,
+   "x": 3.52
+  },
+  "flag_runs": [],
+  "flagged": 7,
+  "resolved": 183
+ },
+ {
+  "line": "82",
+  "to": "Forest Centre",
+  "days": [
+   41,
+   43
+  ],
+  "minutes": 44.5,
+  "shares": {
+   "stop": 43.2,
+   "slow": 6.8,
+   "regulation": 22.9,
+   "moving": 27.1
+  },
+  "top_slow": {
+   "from": "Lemonnier",
+   "to": "Gare Du Midi",
+   "m": 60,
+   "s": 38.2,
+   "x": 4.11
+  },
+  "flag_runs": [
+   {
+    "verdict": "shorter",
+    "from": "Karreveld",
+    "to": "Joseph Baeck",
+    "n": 7,
+    "m": 293,
+    "a": 66.7,
+    "b": 40.1
+   }
+  ],
+  "flagged": 13,
+  "resolved": 160
+ },
+ {
+  "line": "82",
+  "to": "Gare De Berchem",
+  "days": [
+   41,
+   43
+  ],
+  "minutes": 45.9,
+  "shares": {
+   "stop": 45.2,
+   "slow": 6.7,
+   "regulation": 11.3,
+   "moving": 36.8
+  },
+  "top_slow": {
+   "from": "Suede",
+   "to": "Gare Du Midi",
+   "m": 86,
+   "s": 43.5,
+   "x": 2.93
+  },
+  "flag_runs": [
+   {
+    "verdict": "shorter",
+    "from": "Joseph Baeck",
+    "to": "Mennekens",
+    "n": 4,
+    "m": 272,
+    "a": 49.0,
+    "b": 30.4
+   },
+   {
+    "verdict": "longer",
+    "from": "Alcyons",
+    "to": "Berchem-Shopping",
+    "n": 3,
+    "m": 148,
+    "a": 63.5,
+    "b": 103.5
+   }
+  ],
+  "flagged": 12,
+  "resolved": 163
+ },
+ {
+  "line": "92",
+  "to": "Fort-Jaco",
+  "days": [
+   25,
+   43
+  ],
+  "minutes": 54.7,
+  "shares": {
+   "stop": 45.7,
+   "slow": 8.4,
+   "regulation": 4.6,
+   "moving": 41.2
+  },
+  "top_slow": {
+   "from": "Princ. Elisabeth",
+   "to": "Verboekhoven",
+   "m": 94,
+   "s": 52.6,
+   "x": 3.51
+  },
+  "flag_runs": [],
+  "flagged": 2,
+  "resolved": 137
+ },
+ {
+  "line": "92",
+  "to": "Schaerbeek Gare",
+  "days": [
+   25,
+   43
+  ],
+  "minutes": 56.1,
+  "shares": {
+   "stop": 45.3,
+   "slow": 6.5,
+   "regulation": 5.9,
+   "moving": 42.3
+  },
+  "top_slow": {
+   "from": "Stephanie",
+   "to": "Louise",
+   "m": 63,
+   "s": 53.5,
+   "x": 5.4
+  },
+  "flag_runs": [],
+  "flagged": 9,
+  "resolved": 136
+ },
+ {
+  "line": "93",
+  "to": "Legrand",
+  "days": [
+   24,
+   43
+  ],
+  "minutes": 51.0,
+  "shares": {
+   "stop": 45.0,
+   "slow": 5.7,
+   "regulation": 18.8,
+   "moving": 30.5
+  },
+  "top_slow": {
+   "from": "Jacobs Fontaine",
+   "to": "Bockstael",
+   "m": 29,
+   "s": 43.4,
+   "x": 9.73
+  },
+  "flag_runs": [],
+  "flagged": 12,
+  "resolved": 137
+ },
+ {
+  "line": "93",
+  "to": "Stade",
+  "days": [
+   24,
+   43
+  ],
+  "minutes": 53.1,
+  "shares": {
+   "stop": 42.7,
+   "slow": 11.4,
+   "regulation": 10.4,
+   "moving": 35.5
+  },
+  "top_slow": {
+   "from": "Stephanie",
+   "to": "Louise",
+   "m": 240,
+   "s": 102.1,
+   "x": 2.56
+  },
+  "flag_runs": [],
+  "flagged": 10,
+  "resolved": 115
+ }
+]

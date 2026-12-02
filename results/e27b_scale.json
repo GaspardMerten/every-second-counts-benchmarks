@@ -1,0 +1,13 @@
+{
+ "hardware": "x86_64, 20 threads",
+ "files": 178,
+ "parquet_bytes": 473994835,
+ "rows": 58638845,
+ "pg_bytes": 5868142592,
+ "q_pg_s": 0.42983540699788136,
+ "result_rows": 283062,
+ "duck_bytes": 576466944,
+ "q_duck_s": 0.11355047500546789,
+ "q_parquet_polars_s": 0.01823210799921071,
+ "q_parquet_duckdb_s": 0.15024835400254233
+}

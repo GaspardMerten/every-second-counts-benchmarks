@@ -1,0 +1,16 @@
+{
+ "hardware": "x86_64, 20 threads, Linux 7.0.0-44-generic",
+ "reports": 517163,
+ "raw_bytes": 43324912,
+ "agg_bytes": 4590753,
+ "placed_reports": 465709,
+ "placed_parquet_bytes": 3025130,
+ "pg_vp_bytes": 83083264,
+ "pg_placed_bytes": 46882816,
+ "q_pg_s": 0.02952513500349596,
+ "duck_bytes_both": 16265216,
+ "q_duck_s": 0.012310234997130465,
+ "q_parquet_duckdb_s": 0.011699670998496003,
+ "q_parquet_polars_s": 0.0053652679998776875,
+ "result_rows": 22859
+}
