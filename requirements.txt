@@ -1,6 +1,6 @@
 # Library and platform at the commits used for the paper (branch icde-demo)
 microsegments @ git+https://github.com/GaspardMerten/microsegments@a01a0a7
-stibms @ git+https://github.com/GaspardMerten/StibMicrosegments@338d5d8
+stibms @ git+https://github.com/GaspardMerten/StibMicrosegments@0ba3807
 # Storage benchmark
 gtfs-rt-aggregator==0.13.0
 gtfs-realtime-bindings==3.0.0

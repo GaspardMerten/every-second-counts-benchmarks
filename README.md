@@ -68,6 +68,7 @@ data to `data/`. Environment variables:
 | Paper | Result | Script | Data |
 |---|---|---|---|
 | Table I, §II-F | Fixed 30 m vs error-bounded segments against 1 Hz truth at 20/40/60 s; measured/stated error ratio; γ = 1 | `e22_prep.py` then `e26_hel_truth.py`, then `e26_hel_truth.py report` | Helsinki |
+| Table I | Interpolation rows; error bounds at 80/95/99 % confidence (z·σ ≤ ε) | `e26b_interp.py`, `e26c_conf.py` (each with `report`) | Helsinki |
 | §II-A | Bytes per report and counting-query time: aggregator Parquet vs raw protobuf vs DuckDB vs PostgreSQL (Helsinki, 20 s) | `e27_storage_bench.py` | Helsinki |
 | §II-A | Same comparison at demo scale, all Brussels lines, two months (8.1 vs 9.8 vs 100 B/report; 18 vs 114 vs 430 ms) | `e27b_scale_bench.py` | Brussels |
 | §II-A | Slider: re-segmenting from counts (60 ms) vs recounting (2.7 s) | `e27_slider.py <cache>` | Brussels |
