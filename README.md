@@ -12,10 +12,38 @@ The experiments fall into two groups:
 - **Helsinki.** These use only public data from HSL (CC BY 4.0): the 1 Hz
   high-frequency positioning stream, the GTFS-Realtime feed and the GTFS
   timetable. Anyone can rerun them end to end.
-- **Brussels.** These run on the platform's archive of located STIB reports.
-  To rerun them you need an archive of the STIB vehicle-position feed processed
-  by the platform's daily job. Point `MS_DATA` at it (a local folder or a
-  `gs://` bucket).
+- **Brussels.** These run on the platform's archive of located STIB-MIVB
+  reports. The months used in the paper are published with this repository
+  (see *Data*).
+
+## Data
+
+The data is attached to the
+[`data-v1` release](https://github.com/GaspardMerten/every-second-counts-benchmarks/releases/tag/data-v1).
+`SHA256SUMS` lists the checksums.
+
+```bash
+mkdir -p data/brussels data/hsl_hfp/gtfs
+gh release download data-v1 -R GaspardMerten/every-second-counts-benchmarks -D data/release
+(cd data/release && sha256sum -c SHA256SUMS)
+for f in data/release/brussels_*.tar; do tar -xf "$f" -C data/brussels; done
+tar -xf data/release/helsinki_hfp_1hz_2026-11.tar -C data/hsl_hfp
+tar -xzf data/release/helsinki_gtfs_2026-11.tar.gz -C data/hsl_hfp/gtfs
+export MS_DATA=$PWD/data/brussels
+```
+
+| Archive | Content |
+|---|---|
+| `brussels_base.tar` | STIB-MIVB GTFS archive, ingestion markers, line networks, per-segment counts (`linkcube`), passages, coverage, patterns |
+| `brussels_placed_2024-autumn.tar` | Located reports, all lines, Sep–Oct 2024 |
+| `brussels_placed_2025-spring.tar` | Located reports, all lines, Feb–May 2025 |
+| `brussels_placed_2025-autumn.tar` | Located reports, all lines, Sep–Oct 2025 |
+| `helsinki_hfp_1hz_2026-11.tar` | HSL HFP 1 Hz vehicle positions, hourly gzip CSV, 19–24 Nov 2026 (`raw_vm/`) |
+| `helsinki_gtfs_2026-11.tar.gz` | HSL GTFS valid on those days (`hsl.zip`; cut it with `scripts/e6_gtfs.py`) |
+
+Sources: STIB-MIVB open data (vehicle positions and GTFS), redistributed under
+its licence. HSL open data, CC BY 4.0. Located reports are derived by the
+platform's daily job (`StibMicrosegments`) from the STIB-MIVB feed.
 
 ## Setup
 
@@ -57,11 +85,11 @@ data to `data/`. Environment variables:
    python scripts/e6_record.py --out data/hsl_hfp/raw_vm --until 2026-11-25T00:00:00
    ```
    The paper uses weekdays 19, 20, 23 and 24 November 2026, 6–21 h local time,
-   on routes 1003, 1004, 1006, 1007, 1009 (tram) and 1023, 1055 (bus). The
-   stream is live only, so a new recording gives other days. The method and the
-   comparison are the same; the figures will differ slightly.
-2. **Timetable.** Download the HSL GTFS valid on the recorded days to
-   `data/hsl_hfp/gtfs/hsl.zip`, then cut it down to the studied routes:
+   on routes 1003, 1004, 1006, 1007, 1009 (tram) and 1023, 1055 (bus). These
+   recordings are in the `data-v1` release, so this step is only needed for
+   new days.
+2. **Timetable.** `hsl.zip` from the release (or the HSL GTFS valid on your
+   recorded days) goes in `data/hsl_hfp/gtfs/`, then cut it down to the studied routes:
    `python scripts/e6_gtfs.py`.
 3. **Placement and comparison:**
    ```bash
