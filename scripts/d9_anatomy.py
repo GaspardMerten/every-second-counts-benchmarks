@@ -20,7 +20,10 @@ def lines(data):
 
 
 def signals():
-    f = OUT / "signals.json"
+    # the paper's copy of the Overpass response (OpenStreetMap, ODbL), so the run does not depend on Overpass
+    f = Path(__file__).resolve().parent.parent / "data_static" / "osm_traffic_signals_brussels.json"
+    if not f.exists():
+        f = OUT / "signals.json"
     if not f.exists():
         q = '[out:json][timeout:90];(node["highway"="traffic_signals"](50.75,4.22,50.93,4.50);node["crossing"="traffic_signals"](50.75,4.22,50.93,4.50););out;'
         req = urllib.request.Request("https://overpass-api.de/api/interpreter", data=urllib.parse.urlencode({"data": q}).encode(),

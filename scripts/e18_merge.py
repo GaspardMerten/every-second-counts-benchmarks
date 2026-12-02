@@ -7,6 +7,8 @@
   combo_lone : both changes
 Scores: error of the choosing days A against held-out days, sqrt((ms(A-B)+ms(A-C)-ms(B-C))/2), on the groups read
 between stops; announced error on A; groups and length read. Output out/e18/merge.parquet, out/e18/merge.md."""
+import os
+os.makedirs("out/e18", exist_ok=True)
 import sys, os, zlib, numpy as np, polars as pl
 sys.path.insert(0, os.path.dirname(__file__))
 from e2_lib import *

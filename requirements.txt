@@ -11,3 +11,4 @@ polars==2.2.0
 numpy==2.5.5
 # Recording the Helsinki 1 Hz stream
 paho-mqtt==2.2.0
+fastapi==0.165.0

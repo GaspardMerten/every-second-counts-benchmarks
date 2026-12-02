@@ -34,6 +34,7 @@ export MS_DATA=$PWD/data/brussels
 
 | Archive | Content |
 |---|---|
+| `data_static/` (in the repository) | OpenStreetMap traffic signals for Brussels and Helsinki (ODbL), as fetched for the paper |
 | `brussels_base.tar` | STIB-MIVB GTFS archive, ingestion markers, line networks, per-segment counts (`linkcube`), passages, coverage, patterns |
 | `brussels_placed_2024-autumn.tar` | Located reports, all lines, Sep–Oct 2024 |
 | `brussels_placed_2025-spring.tar` | Located reports, all lines, Feb–May 2025 |
@@ -67,16 +68,20 @@ data to `data/`. Environment variables:
 
 | Paper | Result | Script | Data |
 |---|---|---|---|
-| Table I, §II-F | Fixed 30 m vs error-bounded segments against 1 Hz truth at 20/40/60 s; measured/stated error ratio; γ = 1 | `e22_prep.py` then `e26_hel_truth.py`, then `e26_hel_truth.py report` | Helsinki |
-| Table I | Interpolation rows; error bounds at 80/95/99 % confidence (z·σ ≤ ε) | `e26b_interp.py`, `e26c_conf.py` (each with `report`) | Helsinki |
-| §II-A | Bytes per report and counting-query time: aggregator Parquet vs raw protobuf vs DuckDB vs PostgreSQL (Helsinki, 20 s) | `e27_storage_bench.py` | Helsinki |
-| §II-A | Same comparison at demo scale, all Brussels lines, two months (8.1 vs 9.8 vs 100 B/report; 18 vs 114 vs 430 ms) | `e27b_scale_bench.py` | Brussels |
-| §II-A | Slider: re-segmenting from counts (60 ms) vs recounting (2.7 s) | `e27_slider.py <cache>` | Brussels |
-| §II-D | Safety factor γ against held-out days; γ on merged segments | `e18_merge.py`, then `e18_merge.py report` | Brussels |
-| §II-E | Placebo: 4.7 % of 17,947 comparisons flagged; Sep vs Oct before/after BH; scenario 3 (avenue de Jette) | `d19_icde_tests.py <cache> [placebo\|jette\|months]` | Brussels |
-| §III, scenarios 1–2 | Where the time goes on each tram line; traffic lights next to slow spots | `d9_anatomy.py <cache>` | Brussels |
+| Table I, §II-E | Fixed 30 m vs error-bounded counting against 1 Hz truth at 20/40/60 s; measured/stated error ratio | `e22_prep.py`, then `e26_hel_truth.py` (and `report`) | Helsinki |
+| Table I, §II-E | Interpolation rows; interpolation's bias between stops (9–45 %) | `e26b_interp.py` (and `report`) | Helsinki |
+| Table I, §II-E | Error bounds at 80/95/99 % confidence (z·σ ≤ ε) | `e26c_conf.py` (and `report`) | Helsinki |
+| §II-E | 5 m GPS noise: totals unbiased, time moved to neighbours | `e24_hel.py`, `e24_sim.py`, then `e24_report.py` | Helsinki, simulation |
+| §II-A, footnote | Passages rebuilt without vehicle identifiers within 3 % | `tests/test_tracks.py` in `microsegments` (simulated line) | simulation |
+| §II-C | Exact dynamic program gains 0.4 % of segments over the greedy pass | `e17_merge.py`, rule `best` | Brussels |
+| §II-D | Placebo: 4.7 % of 17,947 comparisons flagged; Sep vs Oct; scenario 3 (avenue de Jette) | `d19_icde_tests.py <cache> [placebo\|jette\|months]` | Brussels |
+| §II-F | 8.9 bytes per report with gtfs-rt-aggregator (Helsinki, 20 s) | `e27_storage_bench.py` | Helsinki |
+| §II-F | Slider: re-segmenting from counts (60 ms) vs recounting from reports | `e27_slider.py <cache>` | Brussels |
+| §III, scenarios 1–2 | Where the time goes on each tram line; traffic lights next to slow spots (65 vs 23 %) | `d9_anatomy.py <cache>` (reads `data_static/osm_traffic_signals_brussels.json`) | Brussels |
 | §III, scenario 2 | Bus network (63 lines) vs tram network (18 lines): share of time in slow spots | `d20_bus.py <cache>`, `d20t_tram.py <cache>` | Brussels |
+| §III, scenario 3 | Héros junction, tram 92: change dated to the morning of 28 Oct 2025 | `d13_day.py <cache> 92 2025-09-01 2025-12-12 50.80458 4.34217` | Brussels (needs Nov–Dec 2025, not in `data-v1`) |
 | (supplementary) | End to end: GTFS-Realtime → gtfs-rt-aggregator → microsegments vs same-day 1 Hz truth | `e28_e2e.py` | Helsinki |
+| (not in the paper) | Merging rules against held-out days | `e18_merge.py` (counts may differ slightly from `results/merge_icde23.md`) | Brussels |
 
 ## Helsinki data
 
