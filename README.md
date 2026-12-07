@@ -41,6 +41,7 @@ export MS_DATA=$PWD/data/brussels
 | `brussels_placed_2025-autumn.tar` | Located reports, all lines, Sep–Oct 2025 |
 | `helsinki_hfp_1hz_2026-11.tar` | HSL HFP 1 Hz vehicle positions, hourly gzip CSV, 19–24 Nov 2026 (`raw_vm/`) |
 | `helsinki_gtfs_2026-11.tar.gz` | HSL GTFS valid on those days (`hsl.zip`; cut it with `scripts/e6_gtfs.py`) |
+| `helsinki_table1_parquet.tar` | The 1 Hz tracks already placed on the seven routes, and their 30 m cells (Parquet, output of `e22_prep.py`): enough for Table I |
 
 Sources: STIB-MIVB open data (vehicle positions and GTFS), redistributed under
 its licence. HSL open data, CC BY 4.0. Located reports are derived by the
@@ -64,10 +65,26 @@ data to `data/`. Environment variables:
 | `MS_CACHE` | Brussels scripts | Local cache folder (default `cache`) |
 | `PG_DSN` | E27, E27b | PostgreSQL connection string |
 
+## Table I in one command
+
+Table I needs only the placed 1 Hz tracks, published as Parquet, so the raw
+recordings and the placement step can be skipped:
+
+```bash
+gh release download data-v1 -R GaspardMerten/every-second-counts-benchmarks -p helsinki_table1_parquet.tar -D data/release
+mkdir -p data/hsl_hfp/work_d && tar -xf data/release/helsinki_table1_parquet.tar -C data/hsl_hfp/work_d
+python scripts/table1.py
+```
+
+It runs `e26_hel_truth.py`, `e26b_interp.py` and `e26c_conf.py`, writes
+`out/table1/report.md` and compares each report with the reference output in
+`results/`.
+
 ## Paper result → script
 
 | Paper | Result | Script | Data |
 |---|---|---|---|
+| Table I, §II-E | All rows, from the Parquet data | `table1.py` | Helsinki (`helsinki_table1_parquet.tar`) |
 | Table I, §II-E | Fixed 30 m vs error-bounded counting against 1 Hz truth at 20/40/60 s; measured/stated error ratio | `e22_prep.py`, then `e26_hel_truth.py` (and `report`) | Helsinki |
 | Table I, §II-E | Interpolation rows; interpolation's bias between stops (9–45 %) | `e26b_interp.py` (and `report`) | Helsinki |
 | Table I, §II-E | Error bounds at 80/95/99 % confidence (z·σ ≤ ε) | `e26c_conf.py` (and `report`) | Helsinki |
