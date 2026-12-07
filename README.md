@@ -84,6 +84,7 @@ It runs `e26_hel_truth.py`, `e26b_interp.py` and `e26c_conf.py`, writes
 
 | Paper | Result | Script | Data |
 |---|---|---|---|
+| Fig. 1-3 | Hook, where the time goes, avenue de Jette (10 m cells) | `figures/figs_compact.py`, `figures/fig3_compact.py` (run inside `figures/`) | `figures/*.json` (demo API output) |
 | Table I, §II-E | All rows, from the Parquet data | `table1.py` | Helsinki (`helsinki_table1_parquet.tar`) |
 | Table I, §II-E | Fixed 30 m vs error-bounded counting against 1 Hz truth at 20/40/60 s; measured/stated error ratio | `e22_prep.py`, then `e26_hel_truth.py` (and `report`) | Helsinki |
 | Table I, §II-E | Interpolation rows; interpolation's bias between stops (9–45 %) | `e26b_interp.py` (and `report`) | Helsinki |
